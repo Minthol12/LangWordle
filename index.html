@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>LangWordle</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="top">
+      <h1>LangWordle</h1>
+
+      <div class="controls">
+        <label>
+          Language:
+          <select id="language">
+            <option value="en">English</option>
+            <option value="fr">Français</option>
+            <option value="de">Deutsch</option>
+          </select>
+        </label>
+
+        <label>
+          Length:
+          <select id="length">
+            <option value="5" selected>5</option>
+            <option value="4">4</option>
+            <option value="6">6</option>
+          </select>
+        </label>
+
+        <label class="toggle">
+          <input type="checkbox" id="accentToggle" />
+          Ignore accents (é = e)
+        </label>
+
+        <button id="newGame">New Game</button>
+      </div>
+
+      <p class="hint" id="hint"></p>
+    </header>
+
+    <section class="board" id="board" aria-label="game board"></section>
+    <section class="keyboard" id="keyboard" aria-label="on screen keyboard"></section>
+
+    <footer class="status">
+      <p id="status"></p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
